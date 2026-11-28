@@ -2,8 +2,6 @@
 
 **Software Developer · Operating Systems · Embedded Systems · TurkishC**
 
----
-
 ## About Me
 
 Hello! I'm Mehmet. I work on **ARM64 operating systems**, **embedded systems**, and **low-level programming**.
