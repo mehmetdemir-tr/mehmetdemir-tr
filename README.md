@@ -4,30 +4,26 @@
 
 ---
 
-### Sistem Mimarisi & Teknoloji Yığını
+### Tech Stack
 
-| Katman | Odak & Teknolojiler |
+| Stacks | Odak & Teknolojiler |
 | :--- | :--- |
-| **Sistem Dilleri** | `C` · `Rust` · `Go` · `POSIX Shell` |
-| **Çekirdek & Mimari** | `Linux Kernel` · `Linux From Scratch (LFS)` · `musl-libc` |
-| **Hedef Platformlar** | `ARM64 (aarch64)` · `Embedded` · `Mobil` · `Bare Metal` |
-| **Geliştirme & Hata Ayıklama** | `GCC` · `Cargo` · `Make` · `GDB` · `QEMU` |
-
-<div align="left">
-  <img src="https://skillicons.dev" height="36" alt="Tech Stack" />
-</div>
+| **Programming Languages** | `C` · `Rust` · `Go` |
+| **Kernel & Stack** | `Linux Kernel` · `Linux From Scratch (LFS)` · `musl-libc` |
+| **Target Platforms** | `ARM64 (aarch64)` · `Embedded` · `Mobil` · `Bare Metal` |
+| **Developing & Debugging** | `GCC` · `Cargo` · `Make` · `GDB` · `QEMU` |
 
 ---
 
-### Öne Çıkan Proje
+### Best Project i have ever made
 
-* **[PatiOS](https://github.com)** — ARM64 mimarisi için sıfırdan (LFS) inşa edilen, sistem yöneticisi ve servis araçları C diliyle yazılmış `musl-libc` tabanlı hafif Linux dağıtımı.
+* **[PatiOS](https://github.com)** — A lightweight Linux distribution built from scratch (LFS) for the ARM64 architecture, based on `musl-libc`, with system administration and utility tools written in C.
 
 ---
 
-### Yazılar & İletişim
+### Contact with me
 
-Genel teknoloji, sistem programlama ve Linux üzerine notlarımı **Substack** üzerinden paylaşıyorum.
+I am writing articles about Tech and Digital Well-being.
 
 <p align="left">
   <a href="mailto:mehmetd@vuhuv.com">
