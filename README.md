@@ -6,7 +6,7 @@
 
 ### Tech Stack
 
-| Stacks | Odak & Teknolojiler |
+| Stacks | Focus & Technologies |
 | :--- | :--- |
 | **Programming Languages** | `C` · `Rust` · `Go` |
 | **Kernel & Stack** | `Linux Kernel` · `Linux From Scratch (LFS)` · `musl-libc` |
