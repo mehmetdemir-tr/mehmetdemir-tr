@@ -2,18 +2,6 @@
 
 **Software Developer · Operating Systems · Embedded Systems · TurkishC**
 
-<p align="left">
-  <a href="mailto:mehmetd@vuhuv.com">
-    <img src="https://img.shields.io/badge/Email-mehmetd@vuhuv.com-red?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/mehmetdemir-tr/">
-    <img src="https://img.shields.io/badge/LinkedIn-mehmetdemir--tr-blue?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://mehmetdemirtr.substack.com">
-    <img src="https://img.shields.io/badge/Substack-Blog-brightgreen?style=flat-square&logo=substack&logoColor=white" />
-  </a>
-</p>
-
 ---
 
 ## About Me
@@ -62,8 +50,8 @@ I write about technology and digital well-being.
 </p>
 
 <p align="left">
-  <a href="mailto:mehmetd@vuhuv.com">
-    <img src="https://img.shields.io/badge/Email-mehmetd@vuhuv.com-red?style=for-the-badge&logo=gmail" />
+  <a href="mailto:mehmetugurdemir@proton.me">
+    <img src="https://img.shields.io/badge/Email-mehmetugurdemir@proton.me-red?style=for-the-badge&logo=proton-mail" />
   </a>
   <a href="https://www.linkedin.com/in/mehmetdemir-tr/">
     <img src="https://img.shields.io/badge/LinkedIn-mehmetdemir--tr-blue?style=for-the-badge&logo=linkedin" />
