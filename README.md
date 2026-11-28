@@ -15,13 +15,13 @@
 
 ---
 
-### Best Project i have ever made
+### Best Project I Have Ever Made
 
 * **[PatiOS](https://github.com)** — A lightweight Linux distribution built from scratch (LFS) for the ARM64 architecture, based on `musl-libc`, with system administration and utility tools written in C.
 
 ---
 
-### Contact with me
+### Connect with me
 
 I am writing articles about Tech and Digital Well-being.
 
