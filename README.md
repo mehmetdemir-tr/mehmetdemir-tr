@@ -16,7 +16,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 Hello! I'm Mehmet. I work on **ARM64 operating systems**, **embedded systems**, and **low-level programming**.
 
