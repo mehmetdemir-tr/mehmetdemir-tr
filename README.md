@@ -38,6 +38,7 @@ A C-based programming language variation with fully Turkish syntax. Comes with V
 ### [TurkishRS](https://github.com/mehmetdemir-tr/TurkishRS)
 A Rust-based programming language variation with fully Turkish syntax (written by sentences!)
 
+---
 
 <p align="center">
   <b>Feel free to reach out through the channels below.</b>
