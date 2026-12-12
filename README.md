@@ -35,13 +35,9 @@ A C-based programming language variation with fully Turkish syntax. Comes with V
 
 ---
 
-## 📝 Blog & Articles
+### [TurkishRS](https://github.com/mehmetdemir-tr/TurkishRS)
+A Rust-based programming language variation with fully Turkish syntax (written by sentences!)
 
-I write about technology and digital well-being.
-
-📮 **[Substack](https://mehmetdemirtr.substack.com)** — Visit for my latest articles.
-
----
 
 <p align="center">
   <b>Feel free to reach out through the channels below.</b>
@@ -53,9 +49,6 @@ I write about technology and digital well-being.
   </a>
   <a href="https://www.linkedin.com/in/mehmetdemir-tr/">
     <img src="https://img.shields.io/badge/LinkedIn-mehmetdemir--tr-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://mehmetdemirtr.substack.com">
-    <img src="https://img.shields.io/badge/Substack-Blog-brightgreen?style=for-the-badge&logo=substack" />
   </a>
 </p>
 
