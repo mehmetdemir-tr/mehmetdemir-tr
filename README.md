@@ -14,7 +14,7 @@ I've developed my own Linux From Scratch (LFS) based distribution and a fully Tu
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | `C` · `Rust` · `Go` · `TurkishC` |
+| **Languages** | `C` · `Rust` · `Go` · `TurkishC` · `TurkishRS` |
 | **OS & Kernel** | `Linux Kernel` · `Linux From Scratch (LFS)` · `musl-libc` |
 | **Platform** | `ARM64 (aarch64)` · `Embedded` · `Mobile` · `Bare Metal` |
 | **Tools** | `GCC` · `Cargo` · `Make` · `GDB` · `QEMU` |
