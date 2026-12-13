@@ -41,10 +41,13 @@ A Rust-based programming language variation with fully Turkish syntax (written b
 ---
 
 <p align="center">
-  <b>Feel free to reach out through the channels below.</b>
+  <b>Here are the lists / my reachout platforms</b>
 </p>
 
 <p align="left">
+  <a href="https://github.com/stars/mehmetdemir-tr/lists/turkish-programming-languages">
+  <img src="https://img.shields.io/badge/Check%20out%20my%20Turkish%20Programming%20Languages!-black?style=for-the-badge&logo=GitHub" />
+  </a>
   <a href="mailto:mehmetugurdemir@proton.me">
     <img src="https://img.shields.io/badge/Email-mehmetugurdemir@proton.me-red?style=for-the-badge&logo=proton-mail" />
   </a>
